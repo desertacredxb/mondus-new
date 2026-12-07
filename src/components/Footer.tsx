@@ -145,6 +145,7 @@ const Footer = () => {
       </div>
 
       <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-6 py-6 text-xs text-gray-600 dark:text-gray-400 flex flex-col gap-2">
+        <img src="/mondus-group.png" alt="Mondus Group" width={2048} height={858} loading="lazy" className="w-28 h-auto" />
         {/* Mobile View (visible on small screens only) */}
         <div className="flex flex-col sm:hidden gap-2 pb-16">
           <div className="flex flex-row justify-between items-center flex-wrap gap-2">
